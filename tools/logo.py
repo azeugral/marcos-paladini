@@ -38,3 +38,11 @@ icon=Image.new('RGB',(s,s),(11,19,34))
 m=Image.fromarray((sym*255).astype(np.uint8)).crop((x,y,x+w,y+h))
 icon.paste((230,235,241),((s-w)//2,(s-h)//2),m)
 for n in (32,180,192): icon.resize((n,n),Image.LANCZOS).save(os.path.join(OUT,f'icon-{n}.png'))
+
+# versão encorpada da escrita para tamanhos pequenos (barra do topo): traço engrossado antes do potrace
+from scipy.ndimage import binary_dilation
+for nome,it in [('escrita-forte',4)]:
+    m=binary_dilation(txt,iterations=it)
+    x,y,w,h=bbox(m)
+    svg=f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{x} {y} {w} {h}"><path fill="currentColor" fill-rule="evenodd" d="{trace(m)}"/></svg>'
+    open(os.path.join(OUT,nome+'.svg'),'w').write(svg); print(nome,w,h)
