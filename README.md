@@ -7,6 +7,9 @@ Prévia do site do advogado criminalista Marcos Paladini (@marcospaladiniadv), s
 - **Fontes:** Newsreader (títulos) + Geist (texto), self-hosted.
 - **Logo:** PP + escrita vetorizadas do PNG do site antigo (`tools/logo.py`). Fotos: `tools/prep.py`.
 
+## Próximo passo (27/11)
+O Marcos aprovou o formato, mas o site final será institucional, do escritório Porcaro e Paladini com a equipe inteira. Plano em `_ref/PLANO-INSTITUCIONAL.md` (fora do repo).
+
 ## CONFIRMAR
 - Site pessoal (Marcos Paladini) ou do escritório (Porcaro e Paladini)? A prévia é dele, com o escritório numa seção.
 - Ano de início: o site antigo diz "desde janeiro de 2014" na bio e "desde 2016" no texto do escritório.
